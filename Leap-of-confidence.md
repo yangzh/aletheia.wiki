@@ -1,0 +1,1 @@
+Leap of confidence tries to translate the hidden relations (among 2 concepts) to a new concept, and see how it will bring new insights.

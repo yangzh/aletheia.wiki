@@ -1,5 +1,11 @@
 This page serves (for now) as the tutorial for Aletheia, a bio-medical literature search / discovery service.
 
+Note currently this service is still in its infancy, in the sense that some of its features are still in development and there are still bugs lurking around. I would really appreciate bug reports, feature requests and general comments from dedicated users.
+
+## Quick start
+
+## Tutorial
+
 So far we have 3 algorithms (or **guides**):
 - [spotlight](spotlight)
 - [scavenger hunt](scavenge)

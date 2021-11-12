@@ -21,8 +21,11 @@ The web interface should be relatively self-explanatory: you enter the query (mo
 [[https://github.com/yangzh/aletheia/blob/main/wiki/ui.png|alt=UI]]
 
  
+### Navigation
 
 If you find this page via the "Tutorial" from the navigation bar, there is no further explanation. The navigation bar also allows you to file a bug report.
+
+### Algorithm selection
 
 We have 3 algorithms (or **guides** in this context):
 - [spotlight](spotlight): navigate from a single starting concept, the default tab;
@@ -30,6 +33,16 @@ We have 3 algorithms (or **guides** in this context):
 - [leap of confidence](leap): propose / discover novel insights with a third concept, following implicit edges between source and destination, think this as a process of **analogical reasoning**.
 
 Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
+
+### Visual inspection
+
+If you hover mouse over any button in the toolbar, a brief tip will pop up.
+
+If you click on the edge (or the **predicate** along the edge), the related citations will appear in the right **Reference** panel.
+
+### Reference
+
+
 
 
 

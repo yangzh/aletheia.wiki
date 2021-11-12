@@ -9,7 +9,9 @@ So far we have 3 algorithms (or **guides**):
 
 ## Final words
 
-I sincerely hope you can find value in this little service, with whatever you are working on. I can be reached by the following means:
+I sincerely hope you can find value in this little service, with whatever you are working on. 
+
+I can be reached by the following means:
 
 - Bug report: [here](https://github.com/yangzh/aletheia/issues) (may require Github account);
 - General comments / questions: yangzh@gmail.com.

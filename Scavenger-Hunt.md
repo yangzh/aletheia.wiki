@@ -1,0 +1,1 @@
+Scavenger Hunt tries to find all hidden relations among 2 concepts.

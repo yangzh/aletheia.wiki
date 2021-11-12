@@ -4,7 +4,7 @@ This serves (for now) as the start point for Aletheia, a bio-medical literature 
 
 [Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology.
 
-Just image the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS)(https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and relations are pre-defined predicates such as ...
+Just image the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and relations are pre-defined predicates such as ...
 
 To give you a rough sense of the literature (as the dataset), we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
 

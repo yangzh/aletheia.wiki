@@ -10,6 +10,8 @@ In contrast, Aletheia is a semantic search / discovery service, in the sense tha
 
 To give you a rough sense of the dataset, we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
 
+Since no one can be ahead of what's happening in the bio-medical research, even in their own speciality field, a search service can potentially be very useful as it will expand the users horizon to the most up-to-date citations. Furthermore, a discovery feature can direct the users to novel solutions that they were not aware of, or haven't thought of. Aletheia tries to achieve both search and discovery with an intuitive web interface.
+
 ## Quick start
 
 We have 3 algorithms (or **guides** in this context):

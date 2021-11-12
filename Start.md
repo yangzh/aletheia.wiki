@@ -4,9 +4,11 @@ This serves (for now) as the start point for Aletheia, a bio-medical literature 
 
 [Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology.
 
-Just image the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and relations are pre-defined predicates such as ...
+Everyone knows and uses keyword-based search service such as [PubMed](https://pubmed.ncbi.nlm.nih.gov/) and [Google Scholar](https://scholar.google.com/). However, these tools are not sufficient in the sense that word/token matching only skims the surface of semantic meaning and you will miss a big portion of the expected result that your work depends on.
 
-To give you a rough sense of the literature (as the dataset), we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
+In contrast, Aletheia is a semantic search / discovery service, in the sense that we model the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and edges are pre-defined predicates (for example, CAUSES, or COEXISTS_WITH). 
+
+To give you a rough sense of the dataset, we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
 
 ## Quick start
 

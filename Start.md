@@ -21,6 +21,11 @@ We have 3 algorithms (or **guides** in this context):
 - [scavenger hunt](scavenge)
 - [leap of confidence](leap)
 
+The web interface should be relatively self-explanatory: you enter the query (mostly the concept), click "Go!" and the service will retrieve the result for visual inspection. 
+
+Note that currently we only take the UMLS concept id: obviously a free-text query (of medical concept) will be enormously more useful and we are in active development of that with suggest. For the time being, use [explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, C0162373 for prozac).
+
+
 ## Parting words
 
 I sincerely hope you can find value in this service, with whatever you are working on. 

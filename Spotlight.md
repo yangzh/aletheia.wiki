@@ -1,0 +1,1 @@
+Spotlight is designed to navigate among the knowledge graph of bio-medical literature, where the nodes are UMLS concepts and edges are pre-defined predicates.

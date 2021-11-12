@@ -4,5 +4,5 @@ This page serves (for now) as the tutorial for Aletheia, a bio-medical literatur
 
 So far we have 3 algorithms (or guides):
 - [spotlight](spotlight)
-- [scavenger hunt](scavenger hunt)
-- [leap of confidence](leap of confidence)
+- [scavenger hunt](scavenge)
+- [leap of confidence](leap)

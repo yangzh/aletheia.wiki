@@ -7,4 +7,8 @@ We will return:
 - so-called 1-hop forward paths: essentially concept A to concept X (via certain predicate), and to concept B (via another predicate);
 - so-called 1-hop backward paths: essentially concept B to concept X (via certain predicate), and to concept A (via another predicate).
 
-User can click on each paths (and the associated predicate) to examine the relevant references.    
+User can click on each paths (and the associated predicate) to examine the relevant references.
+
+If you follow the example case, you will see 
+
+[[https://github.com/yangzh/aletheia/blob/main/wiki/hunt.png|alt=hunt]] 

@@ -52,9 +52,11 @@ The result set (from this service) will be rendered visually.
 
 The direction of the edge indicates the subject-predicate-object relationship, for example, Prozac **CAUSES** urticarial vasculitis, or copaxone **COEXISTS_WITH** Prozac.
 
-If you click on the edge (or the **predicate** along the edge), the related citations will appear in the right **Reference** panel.
+If you examine more closely, gray edges (as opposed to blue ones) indicates the relations are marked as trivial, as there are so many mentioning. The novel edges are marked as blue. 
+ 
+Click on the edge (or the **predicate** along the edge), and the related citations will appear in the right **Reference** panel.
 
-If you click on any concept, the right **Reference** panel will contain the binocular button, which allow you to initiate new query based on that concept.
+Click on any concept, and the right **Reference** panel will contain the binocular button, which allow you to initiate new query based on that concept.
 
 Feel free to drag any concepts or edges, to make the visualization less cluttered. 
 

@@ -23,7 +23,9 @@ The web interface should be relatively self-explanatory: you enter the query (mo
  
 ### Navigation
 
-If you find this page via the "Tutorial" from the navigation bar, there is no further explanation. The navigation bar also allows you to file a bug report.
+If you find this page via the "Tutorial" from the navigation bar, well, there is no further explanation. 
+
+The navigation bar also allows you to file a bug report.
 
 ### Algorithm selection
 
@@ -38,9 +40,23 @@ Note that currently we only take the UMLS concept id. Obviously a free-text quer
 
 If you hover mouse over any button in the toolbar, a brief tip will pop up.
 
+The most useful features are zoom in/out and reset.
+
+Be careful about the trash can as it will clear the whole canvas.
+
+You can change the aspect ratio (of the canvas) if you have a wide screen.
+
+The canvas can be locked. Once locked, the content won't be changed by further actions.
+
 If you click on the edge (or the **predicate** along the edge), the related citations will appear in the right **Reference** panel.
 
+If you click on any concept, the right **Reference** panel will contain the binocular button, which allow you to initiate new query based on that concept.
+
 ### Reference
+
+The Reference panel is located to the right side, which offers related citations / publications.
+
+The related subject, object and predicate are marked in bold within the surrounding sentence, and full citations is just a click away from PubMed site.
 
 
 

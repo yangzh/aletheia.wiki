@@ -9,6 +9,6 @@ We will return:
 
 User can click on each paths (and the associated predicate) to examine the relevant references.
 
-If you follow the example case, you will see 
+If you follow the example case, you will see something like this:
 
 [[https://github.com/yangzh/aletheia/blob/main/wiki/hunt.png|alt=hunt]] 

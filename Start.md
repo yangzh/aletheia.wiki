@@ -34,7 +34,7 @@ We have 3 algorithms (or **guides** in this context):
 - [scavenger hunt](scavenge): identify hidden edges between a pair of concepts (the source and destination);
 - [leap of confidence](leap): propose / discover novel insights with a third concept, following implicit edges between source and destination, think this as a process of **analogical reasoning**.
 
-Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
+Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [Metathesaurus Explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
 
 ### Visual inspection
 

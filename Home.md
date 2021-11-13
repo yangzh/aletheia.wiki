@@ -1,1 +1,77 @@
-Welcome to the aletheia wiki!
+## Introduction
+
+This serves (for now) as the start point for Aletheia, a bio-medical literature semantic search and discovery service.
+
+[Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology.
+
+Everyone knows and uses keyword-based search service such as [PubMed](https://pubmed.ncbi.nlm.nih.gov/) and [Google Scholar](https://scholar.google.com/). However, these tools are not sufficient in the sense that word/token matching only skims the surface of semantic meaning and you will miss a big portion of the expected result that your work depends on.
+
+In contrast, Aletheia is a semantic search / discovery service, in the sense that we model the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and edges are pre-defined predicates (for example, CAUSES, or COEXISTS_WITH, complete list [here](predicates)). The concepts form a manually-curated (and well-organized) hierarchy, and we have 350K+ of them in our system.
+
+To give you a rough sense of the dataset, we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
+
+Since no one can be ahead of what's happening in the bio-medical research, even in their own speciality field, a search service can potentially be very useful as it expands the user's horizon to the most up-to-date citations. Furthermore, a discovery feature can direct users to novel solutions that they were not aware of, or haven't thought of. 
+
+Aletheia tries to achieve search and discovery with an intuitive web interface: the targeted audience will be:
+
+- researchers and doctors from academic institutions, non-profit or for-profit organizations such as hospitals / clinics / pharmaceutical companies;
+- drug development, clinical study, biomedical research or healthcare industry.
+
+## Quick start
+
+The web interface should be relatively self-explanatory: you enter the query (mostly the concept), click "Go!" and the service will retrieve the result for visual inspection. 
+
+[[https://github.com/yangzh/aletheia/blob/main/wiki/ui.png|alt=UI]]
+
+ 
+### Navigation
+
+If you find this page via the "Tutorial" from the navigation bar, well, there is no further explanation. 
+
+The navigation bar also allows you to file a bug report.
+
+### Algorithm selection
+
+We have 3 algorithms (or **guides** in this context):
+- [spotlight](spotlight): navigate from a single starting concept, the default tab;
+- [scavenger hunt](scavenge): identify hidden edges between a pair of concepts (the source and destination);
+- [leap of confidence](leap): propose / discover novel insights with a third concept, following implicit edges between source and destination, think this as a process of **analogical reasoning**.
+
+Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [Metathesaurus Explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
+
+### Visual inspection panel
+
+If you hover mouse over any button in the toolbar, a brief tip will pop up.
+
+- The most useful features are zoom in/out and reset.
+- Be careful about the trash can as it will clear the whole canvas.
+- You can change the aspect ratio (of the canvas) if you have a wide screen.
+- The canvas can be locked. Once locked, the content won't be changed by further actions.
+
+The result set (from this service) will be rendered visually. 
+
+The direction of the edge indicates the subject-predicate-object relationship, for example, Prozac **CAUSES** urticarial vasculitis, or copaxone **COEXISTS_WITH** Prozac.
+
+If you examine more closely, gray edges (as opposed to blue ones) indicates the relations are marked as trivial, as there are so many mentioning. The novel edges are marked as blue. 
+ 
+Click on the edge (or the **predicate** along the edge), and the related citations will appear in the right **Reference** panel.
+
+Click on any concept, and the right **Reference** panel will contain the binocular button, which allow you to initiate new query based on that concept.
+
+Feel free to drag any concepts or edges, to make the visualization less cluttered. 
+
+### Reference panel
+
+The Reference panel is located to the right side, which offers related citations / publications.
+
+The related subject, object and predicate are marked in bold within the surrounding snippet, and full citations is just a click away from PubMed site. However, currently it's up to the user's own subscription for the full text (of the publication), unless they are freely available. 
+
+## Parting words
+
+I sincerely hope you can find value in this service, with whatever you are working on. 
+
+Note this service is still in its infancy, in the sense that some of its features are still in development and bugs are still lurking around. I would really appreciate bug reports, feature requests and general comments from motivated users:
+
+- Submit Bug report or feature request [here](https://github.com/yangzh/aletheia/issues), note Github account is required;
+- General comments / questions: yangzh@gmail.com.
+

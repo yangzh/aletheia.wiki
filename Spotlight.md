@@ -1,4 +1,4 @@
-Spotlight is designed to navigate the knowledge graph (of bio-medical literature) from a single start. 
+Spotlight is designed to navigate the knowledge graph (of bio-medical literature) with a single concept: the single concept can be either the start or the end of the discovered relations.
 
 If you go to [Aletheia site](https://kongming.app), click on "Spotlight" and "Prozac", for example.
 

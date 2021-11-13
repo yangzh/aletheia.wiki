@@ -40,27 +40,26 @@ Note that currently we only take the UMLS concept id. Obviously a free-text quer
 
 If you hover mouse over any button in the toolbar, a brief tip will pop up.
 
-The most useful features are zoom in/out and reset.
+- The most useful features are zoom in/out and reset.
+- Be careful about the trash can as it will clear the whole canvas.
+- You can change the aspect ratio (of the canvas) if you have a wide screen.
+- The canvas can be locked. Once locked, the content won't be changed by further actions.
 
-Be careful about the trash can as it will clear the whole canvas.
+The result set (from this service) will be rendered visually. 
 
-You can change the aspect ratio (of the canvas) if you have a wide screen.
-
-The canvas can be locked. Once locked, the content won't be changed by further actions.
+The direction of the edge indicates the subject-predicate-object relationship, for example, Prozac **CAUSES** urticarial vasculitis, or copaxone **COEXISTS_WITH** Prozac.
 
 If you click on the edge (or the **predicate** along the edge), the related citations will appear in the right **Reference** panel.
 
 If you click on any concept, the right **Reference** panel will contain the binocular button, which allow you to initiate new query based on that concept.
 
+Feel free to drag any concepts or edges, to make the visualization less cluttered. 
+
 ### Reference
 
 The Reference panel is located to the right side, which offers related citations / publications.
 
-The related subject, object and predicate are marked in bold within the surrounding sentence, and full citations is just a click away from PubMed site.
-
-
-
-
+The related subject, object and predicate are marked in bold within the surrounding snippet, and full citations is just a click away from PubMed site. However, currently it's up to the user's own subscription for the full text (of the publication), unless they are freely available. 
 
 ## Parting words
 

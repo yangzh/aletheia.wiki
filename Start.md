@@ -39,7 +39,7 @@ We have 3 algorithms (or **guides** in this context):
 
 Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [Metathesaurus Explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
 
-### Visual inspection
+### Visual inspection panel
 
 If you hover mouse over any button in the toolbar, a brief tip will pop up.
 
@@ -60,7 +60,7 @@ Click on any concept, and the right **Reference** panel will contain the binocul
 
 Feel free to drag any concepts or edges, to make the visualization less cluttered. 
 
-### Reference
+### Reference panel
 
 The Reference panel is located to the right side, which offers related citations / publications.
 

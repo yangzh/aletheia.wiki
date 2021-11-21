@@ -26,7 +26,7 @@ The web interface should be relatively self-explanatory: you enter the query (mo
  
 ### Navigation
 
-If you find this page via the "Tutorial" from the navigation bar, well, there is no further explanation. 
+If you find this page via the "Tutorial" from the navigation bar, well, there is no further explanation, read on.
 
 The navigation bar also allows you to file a bug report.
 
@@ -37,7 +37,7 @@ We have 3 algorithms (or **guides** in this context):
 - [scavenger hunt](scavenge): identify hidden edges between a pair of concepts (the source and destination);
 - [leap of confidence](leap): propose / discover novel insights with a third concept, following implicit edges between source and destination, think this as a process of **analogical reasoning**.
 
-Note that currently we only take the UMLS concept id. Obviously a free-text query (of medical concept) will be enormously more useful: it's in active development ([issue tracking](https://github.com/yangzh/aletheia/issues/1), keep tuned). For the time being, use [Metathesaurus Explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)).
+All query boxes take either free-form text (for example, prozac, alzheimer) or UMLS concept id. Note currently free-form text is still under beta and ff you notice anything wrong, don't hestitate to file a bug. Alternatively you can use [Metathesaurus Explorer](https://uts.nlm.nih.gov/uts/umls/home) to get the concept ID (for example, **C0162373** for [prozac](https://uts.nlm.nih.gov/uts/umls/concept/C0162373)) and use UMLS CUI in the query box.
 
 ### Visual inspection panel
 

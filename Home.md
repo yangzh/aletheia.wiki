@@ -6,7 +6,7 @@ This serves (for now) as the start point for Aletheia, a bio-medical literature 
 
 Everyone knows and uses keyword-based search service such as [PubMed](https://pubmed.ncbi.nlm.nih.gov/) and [Google Scholar](https://scholar.google.com/). However, these tools are not sufficient in the sense that word/token matching only skims the surface of semantic meaning and you will miss some portion of the expected result that your work/inspiration may depend on.
 
-In contrast, Aletheia is a semantic discovery service, in the sense that we model the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus and edges are pre-defined predicates (for example, CAUSES, or COEXISTS_WITH, complete list [here](predicates)). The concepts form a manually-curated (and well-organized) hierarchy, and we have 360K+ of them in our system.
+In contrast, Aletheia is a semantic discovery service, in the sense that we model the vast corpus of bio-medical literature as an inter-connected knowledge graph of nodes and relations, where nodes are concepts from [UMLS](https://en.wikipedia.org/wiki/Unified_Medical_Language_System) meta-thesaurus (we have 360k+ of them) and edges are pre-defined predicates (for example, CAUSES, or COEXISTS_WITH, complete list [here](predicates)): essentially we are taking advantage of the collection of biomedical work from the whole research community.
 
 To give you a rough sense of the dataset, we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021.
 

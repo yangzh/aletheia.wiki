@@ -2,7 +2,7 @@
 
 This serves (for now) as the start point for Aletheia, a bio-medical literature semantic discovery service.
 
-[Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology. It's only fitting as we are providing a discovery service.
+[Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology: it's only fitting here as we are providing a discovery service.
 
 Everyone knows and uses keyword-based search service such as [PubMed](https://pubmed.ncbi.nlm.nih.gov/) and [Google Scholar](https://scholar.google.com/). However, these tools are not sufficient in the sense that word/token matching only skims the surface of semantic meaning and you will miss some portion of the expected result that your work/inspiration may depend on.
 

@@ -10,12 +10,9 @@ In contrast, Aletheia is a semantic discovery service, in the sense that we mode
 
 To give you a rough sense of the dataset, we have 32M+ citations (publications), and 110M+ relations in the knowledge graph, as of Aug, 2021. The graph contains 360k+ nodes/concepts, and 45M+ unique edges, each modeling an unique hint of discovery.
 
-Since no one can be fully aware of what's happening in the bio-medical research, even in their own speciality field, a search service can potentially be very useful as it expands the user's horizon to the most up-to-date citations. In contrast, a discovery service can researchers to novel insights / inspirations that they were not aware of, or haven't thought of. In terms of priority, the search is (to some extent) provided as a by-product of discovery, which is the most interesting part of this service.
+Since no one can be fully aware of what's happening in the bio-medical research, even in their own speciality field, a search service can potentially be very useful as it expands the researcher's horizon to the most up-to-date publications. In addition, a discovery service can offer researchers novel insights / inspirations that they were not aware of, or haven't thought of. In terms of priority, the search is (to some extent) provided as a by-product of discovery, which is the most interesting part of this service.
 
-Aletheia tries to achieve search and discovery with an intuitive web interface: the targeted audience will be:
-
-- researchers and doctors from academic institutions, non-profit or for-profit organizations such as hospitals / clinics / pharmaceutical companies;
-- drug development, clinical study, biomedical research or healthcare industry.
+Aletheia tries to achieve search and discovery with an intuitive web interface: the targeted audience will be researchers and doctors from academic institutions, non-profit or for-profit organizations such as hospitals / clinics / pharmaceutical companies, performing drug development, clinical study, biomedical research or healthcare industry.
 
 ## Quick start
 

@@ -2,7 +2,7 @@
 
 This serves (for now) as the start point for Aletheia, a bio-medical literature semantic discovery service.
 
-The canonical site is (https://kongming.app)[https://kongming.app].
+The canonical site is https://kongming.app.
 
 [Aletheia](https://en.wikipedia.org/wiki/Aletheia) is the personification of truth (or disclosure) in ancient Greek philosophy and mythology: it's only fitting here as we are providing a discovery service.
 
